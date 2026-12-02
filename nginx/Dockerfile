@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=nginx
-ARG VERSION=1.30.7
+ARG VERSION=1.30.8
 ARG NGINX_FROM_IMAGE=nginx:${VERSION}
 FROM ${NGINX_FROM_IMAGE} AS builder
 
