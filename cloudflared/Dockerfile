@@ -1,5 +1,5 @@
 # renovate: datasource=github-releases depName=cloudflare/cloudflared
-ARG VERSION=2026.11.1
+ARG VERSION=2026.11.2
 
 FROM --platform=$BUILDPLATFORM golang:1.27 AS builder
 
